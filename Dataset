@@ -1,0 +1,24 @@
+UNSW-NB15 at a glance
+
+Total records ≈ 92,332 across 45 features. 
+
+Target: label (0 = Benign, 1 = Malicious).
+
+Dataset combined training + testing partitions for unified preprocessing.
+
+Dataset Overview
+
+Combines both training and testing sets.
+
+Contains approximately 92,332 records.
+
+Comprises 45 distinct network traffic attributes.
+
+Target Variable: label → 0 = Benign, 1 = Malicious
+
+Class balance
+
+The dataset is nearly perfectly balanced. 
+
+Thus, special techniques like data resampling were not necessary for this evaluation
+
